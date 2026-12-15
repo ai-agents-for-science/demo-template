@@ -9,10 +9,13 @@
 > 4. Check that there are no API keys, passwords or personal data in what you uploaded.
 > 5. Tell the organisers it is ready. They link it from the event page.
 >
+> Example: [2026-11-zerweck-autoresearch-quantum-states](https://github.com/ai-agents-for-science/2026-11-zerweck-autoresearch-quantum-states),
+> a demo page in `page/` that people can click through.
+>
 > You have maintainer access; the organisers can also edit. Files over 100 MB: put them on
 > Zenodo and link them here.
 
-Shown at [AI Agents for Science Zurich](https://ai-agents-for-science.github.io), Month Year.
+Shown at [AI Agents for Science Zurich](https://aiagentsforscience.com), Month Year.
 
 **Speaker:** Name, affiliation
 
